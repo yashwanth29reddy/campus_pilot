@@ -48,3 +48,13 @@ def _get_credentials() -> Credentials:
         TOKEN_PATH.write_text(creds.to_json())
 
     return creds
+
+
+def _build(service_name: str, version: str):
+    from googleapiclient.discovery import build
+
+    return build(service_name, version, credentials=_get_credentials())
+
+
+def get_gmail_service():
+    """Return an authenticated Gmail API service object."""
