@@ -58,3 +58,13 @@ def _build(service_name: str, version: str):
 
 def get_gmail_service():
     """Return an authenticated Gmail API service object."""
+    return _build("gmail", "v1")
+
+
+def get_calendar_service():
+    """Return an authenticated Google Calendar API service object."""
+    return _build("calendar", "v3")
+
+
+def ensure_authorized() -> None:
+    """Force the OAuth flow so we fail fast with a clear message."""
