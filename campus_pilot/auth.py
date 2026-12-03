@@ -68,3 +68,12 @@ def get_calendar_service():
 
 def ensure_authorized() -> None:
     """Force the OAuth flow so we fail fast with a clear message."""
+    _get_credentials()
+    print("Authorized. Token saved to token.json")
+
+
+if __name__ == "__main__":
+    try:
+        ensure_authorized()
+    except Exception as e:  # noqa: BLE001 - show the user what went wrong
+        print(f"ERROR: {e}")
