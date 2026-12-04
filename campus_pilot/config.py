@@ -1,0 +1,10 @@
+"""User preferences: which email categories to track, model settings, etc.
+
+First run triggers setup_wizard() which interactively collects preferences
+and writes them to config.json next to this package.
+"""
+
+from __future__ import annotations
+
+import json
+import os
