@@ -8,3 +8,13 @@ from __future__ import annotations
 
 import json
 import os
+from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+CONFIG_PATH = PROJECT_DIR / "config.json"
+
+CATEGORY_LABELS = {
+    "exams": "Exams / quiz / tests",
+    "assignments": "Assignments / deadlines",
+    "events": "Campus events / fests",
+    "placements": "Placements / internships",
