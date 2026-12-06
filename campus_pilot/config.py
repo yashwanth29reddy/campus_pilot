@@ -18,3 +18,13 @@ CATEGORY_LABELS = {
     "assignments": "Assignments / deadlines",
     "events": "Campus events / fests",
     "placements": "Placements / internships",
+    "higher-studies": "Masters / study abroad info",
+    "sports": "Sports / clubs",
+    "workshops": "Workshops / hackathons",
+    "other": "Other academic notices",
+}
+
+DEFAULT_CONFIG = {
+    "name": "",
+    "categories": ["exams", "assignments", "events"],
+    "categories_have_zones": True,
