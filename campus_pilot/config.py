@@ -28,3 +28,13 @@ DEFAULT_CONFIG = {
     "name": "",
     "categories": ["exams", "assignments", "events"],
     "categories_have_zones": True,
+    "max_emails": 30,
+    "lookback_days": 14,
+    "timezone": "Asia/Kolkata",
+    "calendar_id": "primary",
+    "ollama_url": "http://localhost:11434/v1",
+    "ollama_model": "qwen3.5:9b",
+    "reminder_minutes": 60,
+}
+
+
