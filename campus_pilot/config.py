@@ -38,3 +38,13 @@ DEFAULT_CONFIG = {
 }
 
 
+def load_config() -> dict:
+    if not CONFIG_PATH.exists():
+        raise FileNotFoundError(
+            f"config.json not found at {CONFIG_PATH}. Run 'python main.py setup' first."
+        )
+    with CONFIG_PATH.open() as f:
+        cfg = json.load(f)
+    merged = {**DEFAULT_CONFIG, **cfg}
+    return merged
+
