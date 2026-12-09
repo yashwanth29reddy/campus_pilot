@@ -48,3 +48,13 @@ def load_config() -> dict:
     merged = {**DEFAULT_CONFIG, **cfg}
     return merged
 
+
+def save_config(cfg: dict) -> None:
+    with CONFIG_PATH.open("w") as f:
+        json.dump(cfg, f, indent=2)
+    print(f"\nSaved preferences to {CONFIG_PATH}\n")
+
+
+def setup_wizard() -> dict:
+    print("=" * 60)
+    print("  CAMPUS PILOT SETUP WIZARD")
