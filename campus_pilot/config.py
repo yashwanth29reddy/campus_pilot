@@ -58,3 +58,13 @@ def save_config(cfg: dict) -> None:
 def setup_wizard() -> dict:
     print("=" * 60)
     print("  CAMPUS PILOT SETUP WIZARD")
+    print("=" * 60)
+
+    name = input("\nWhat should I call you? ").strip() or "student"
+
+    print("\nWhich email categories should I track for your calendar?")
+    print("(Enter numbers separated by commas, e.g. 1,2,3 — or 'all')")
+    keys = list(CATEGORY_LABELS)
+    for i, key in enumerate(keys, 1):
+        print(f"  {i}. {CATEGORY_LABELS[key]}")
+
