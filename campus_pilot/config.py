@@ -68,3 +68,13 @@ def setup_wizard() -> dict:
     for i, key in enumerate(keys, 1):
         print(f"  {i}. {CATEGORY_LABELS[key]}")
 
+    answer = input("\nYour selection: ").strip().lower()
+    selected = []
+    if answer == "all":
+        selected = keys
+    else:
+        try:
+            nums = [int(x.strip()) for x in answer.split(",") if x.strip()]
+            for n in nums:
+                if 1 <= n <= len(keys):
+                    selected.append(keys[n - 1])
