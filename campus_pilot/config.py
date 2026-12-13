@@ -78,3 +78,13 @@ def setup_wizard() -> dict:
             for n in nums:
                 if 1 <= n <= len(keys):
                     selected.append(keys[n - 1])
+        except ValueError:
+            pass
+    if not selected:
+        print("No valid selection — keeping default categories.")
+        selected = list(DEFAULT_CONFIG["categories"])
+
+    print(f"\nCategories you'll track: {', '.join(CATEGORY_LABELS[k] for k in selected)}")
+
+    days = input("\nHow many days of past mail should I scan on first run? [14] ").strip()
+    try:
