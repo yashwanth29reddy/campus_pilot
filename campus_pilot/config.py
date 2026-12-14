@@ -88,3 +88,13 @@ def setup_wizard() -> dict:
 
     days = input("\nHow many days of past mail should I scan on first run? [14] ").strip()
     try:
+        days = int(days)
+    except ValueError:
+        days = 14
+
+    cfg = dict(DEFAULT_CONFIG)
+    cfg["name"] = name
+    cfg["categories"] = selected
+    cfg["lookback_days"] = days
+    save_config(cfg)
+    return cfg
