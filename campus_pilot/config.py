@@ -98,3 +98,7 @@ def setup_wizard() -> dict:
     cfg["lookback_days"] = days
     save_config(cfg)
     return cfg
+
+
+def has_config() -> bool:
+    return CONFIG_PATH.exists()
