@@ -3,3 +3,8 @@
   "categories": [
     "exams",
     "assignments",
+    "workshops"
+  ],
+  "categories_have_zones": true,
+  "max_emails": 20,
+  "lookback_days": 35,
