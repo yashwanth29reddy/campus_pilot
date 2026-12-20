@@ -13,3 +13,4 @@
   "ollama_url": "http://localhost:11434/v1",
   "ollama_model": "qwen3.5:9b",
   "reminder_minutes": 60
+}
